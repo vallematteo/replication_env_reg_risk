@@ -1,0 +1,26 @@
+# Local and editor files
+.DS_Store
+._*
+.ipynb_checkpoints/
+.vscode/
+.idea/
+
+# Python and R caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.Rhistory
+.RData
+.Rproj.user/
+
+# Local environments and credentials
+.venv/
+venv/
+.env
+.env.*
+
+# Licensed downloads and generated results
+data_construction/raw/*
+!data_construction/raw/.gitkeep
+output/*
+!output/.gitkeep
